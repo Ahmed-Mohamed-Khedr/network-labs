@@ -60,8 +60,8 @@ WAN links: `ip ospf network point-to-point`, `ip ospf authentication message-dig
 The BR3–R9 link was up/up but passed no traffic (ARP Incomplete, ping 0%). Restarts and rebuilding the link did not help. `show cdp neighbors` showed R9, proving Layer 2 was alive — so the fault was Layer 3: R9's address had been typed as **17.16.4.2** instead of **172.16.4.2**. One missing digit put the two routers on different networks. Lesson: up/up means the cable works; it does not mean the address is right.
 
 ## Files in this folder
-- `01-topology.png` – final topology with area plan, LSA types and per-router config notes
-- `02-isolation-failed-ping.png` – Branch 3 unreachable before the Virtual Link
-- `03-hq-neighbors-and-routes.png` – all adjacencies FULL (incl. OSPF_VL0) and the full routing table (O / O IA / O E2)
-- `04-md5-authentication.png` – cryptographic authentication enabled on BR1
-- `05-final-pings.png` – HQ PC reaching 192.168.4.10 and 172.16.5.1 after the fix
+- `day3-configs.md` – full configurations of all 5 routers and the VPCS hosts, exactly as built
+- `1.png` – final topology with area plan, LSA types and per-router config notes
+- `2.png` – HQ: all adjacencies FULL (incl. OSPF_VL0) and the full routing table (O / O IA / O E2)
+- `3.png` – MD5 cryptographic authentication enabled (BR1)
+- `4.png` – HQ PC reaching 192.168.4.10 and 172.16.5.1 after the fix
